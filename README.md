@@ -30,7 +30,6 @@ I work mainly in **Swift, SwiftUI and UIKit**, with MVVM and Coordinator archite
 
 | Repo | What it is | Built with |
 | --- | --- | --- |
-| **[video-discovery](https://github.com/enestalhaucar/video-discovery)** | Browse, search, favourite and play videos, with unit, snapshot and UI tests | SwiftUI |
 | **[jat](https://github.com/enestalhaucar/jat)** | Local job application assistant driven by Claude Code: finds, scores and applies to software jobs | TypeScript · Next.js |
 | **[pocket](https://github.com/enestalhaucar/pocket)** | Tiny macOS menu bar vault for snippets, secrets and files, locked behind Touch ID | SwiftUI |
 | **[reddit-mcp-server](https://github.com/enestalhaucar/reddit-mcp-server)** | MCP server that lets Claude and other AI agents search, read and post to Reddit | TypeScript |
