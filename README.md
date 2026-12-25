@@ -16,6 +16,28 @@ I work mainly in **Swift, SwiftUI and UIKit**, with MVVM and Coordinator archite
 
 ---
 
+### 📱 My apps on the App Store
+
+| App | What it is | Built with |
+| --- | --- | --- |
+| **[Wakego](https://apps.apple.com/us/app/wakego-loud-alarm-clock-app/id6757644081)** | Alarm for heavy sleepers: solve a math, quiz, photo or mini-game challenge to stop it. 24 languages | SwiftUI · AlarmKit · Core ML · SpriteKit · RevenueCat |
+| **[Motivation](https://apps.apple.com/us/app/motivation-quotes-widgets/id6821401587)** | Motivational quotes with photo and video themes, home and lock-screen widgets. 28 languages | SwiftUI · WidgetKit · ActivityKit · Supabase |
+| **[Petiverse](https://apps.apple.com/us/app/petiverse-couple-pet-widget/id6753694438)** | Virtual pet that couples raise together, with 30+ screens | SwiftUI · WidgetKit · MapKit · StoreKit |
+
+---
+
+### 🧩 Code you can read
+
+| Repo | What it is | Built with |
+| --- | --- | --- |
+| **[video-discovery](https://github.com/enestalhaucar/video-discovery)** | Browse, search, favourite and play videos, with unit, snapshot and UI tests | SwiftUI |
+| **[jat](https://github.com/enestalhaucar/jat)** | Local job application assistant driven by Claude Code: finds, scores and applies to software jobs | TypeScript · Next.js |
+| **[pocket](https://github.com/enestalhaucar/pocket)** | Tiny macOS menu bar vault for snippets, secrets and files, locked behind Touch ID | SwiftUI |
+| **[reddit-mcp-server](https://github.com/enestalhaucar/reddit-mcp-server)** | MCP server that lets Claude and other AI agents search, read and post to Reddit | TypeScript |
+| **[claude-dev-squad](https://github.com/enestalhaucar/claude-dev-squad)** | 15 specialized AI agents for Claude Code, from product strategy to deployment | Shell |
+
+---
+
 ### 🏗️ Currently building — Şehir Avantaj
 
 A location-based deals platform for Turkish cities, built solo for iOS and Android. It has a clustered map of nearby campaigns, QR code redemption and stamp cards, plus separate panels for businesses and admins. It runs on my own self-hosted backend.
@@ -28,17 +50,9 @@ A location-based deals platform for Turkish cities, built solo for iOS and Andro
 
 ---
 
-### 📱 My apps on the App Store
+### 🚀 Other products
 
-| App | What it is | Built with |
-| --- | --- | --- |
-| **[Wakego](https://apps.apple.com/us/app/wakego-loud-alarm-clock-app/id6757644081)** | Alarm for heavy sleepers: solve a math, quiz, photo or mini-game challenge to stop it. 24 languages | SwiftUI · AlarmKit · Core ML · SpriteKit · RevenueCat |
-| **[Motivation](https://apps.apple.com/us/app/motivation-quotes-widgets/id6821401587)** | Motivational quotes with photo and video themes, home and lock-screen widgets. 28 languages | SwiftUI · WidgetKit · ActivityKit · Supabase |
-| **[Petiverse](https://apps.apple.com/us/app/petiverse-couple-pet-widget/id6753694438)** | Virtual pet that couples raise together, with 30+ screens | SwiftUI · WidgetKit · MapKit · StoreKit |
-
----
-
-### 🚀 Other projects
+_Source is private; happy to walk through any of them._
 
 | Project | What it is | Built with |
 | --- | --- | --- |
@@ -46,17 +60,6 @@ A location-based deals platform for Turkish cities, built solo for iOS and Andro
 | **Vegatra** | AI customer-operations platform for e-commerce that takes action on returns, refunds and shipping | Node.js · TypeScript · Claude AI · Supabase |
 | **Telve** | Espresso-tracking app with an AI brewing coach | SwiftUI · SwiftData · Claude AI |
 | **Animora** | Turns natural-language prompts into AI-generated videos | SwiftUI · Claude AI · AWS Lambda |
-
----
-
-### 🧩 Open source
-
-| Repo | What it is | Built with |
-| --- | --- | --- |
-| **[pocket](https://github.com/enestalhaucar/pocket)** | Tiny macOS menu bar vault for snippets, secrets and files, locked behind Touch ID | SwiftUI |
-| **[reddit-mcp-server](https://github.com/enestalhaucar/reddit-mcp-server)** | MCP server that lets Claude and other AI agents search, read and post to Reddit | TypeScript |
-| **[claude-dev-squad](https://github.com/enestalhaucar/claude-dev-squad)** | 15 specialized AI agents for Claude Code, from product strategy to deployment | Shell |
-| **[video-discovery](https://github.com/enestalhaucar/video-discovery)** | Browse, search, favourite and play videos, with unit, snapshot and UI tests | SwiftUI |
 
 ---
 
@@ -109,14 +112,3 @@ I share iOS & Swift notes on Medium → **[talhaswift.medium.com](https://talhas
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/enestalhaucar/)
 [![X](https://img.shields.io/badge/X-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/enestalhau)
 [![Medium](https://img.shields.io/badge/Medium-12100E?style=flat-square&logo=medium&logoColor=white)](https://talhaswift.medium.com)
-
----
-
-<details>
-<summary>📊 GitHub stats</summary>
-<br/>
-<p align="center">
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=enestalhaucar&show_icons=true&hide_border=true&count_private=true" />
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=enestalhaucar&layout=compact&hide_border=true&langs_count=8" />
-</p>
-</details>
